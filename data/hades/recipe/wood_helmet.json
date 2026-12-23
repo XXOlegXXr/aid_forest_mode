@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": "#minecraft:planks"
+  },
+  "pattern": [
+    "XXX",
+    "X X"
+  ],
+  "result": {
+    "id": "minecraft:leather_helmet",
+    "components": {
+      "minecraft:item_name": "Дерев’яний шолом",
+      "minecraft:enchantable": {
+        "value": 5
+      },
+      "minecraft:max_damage": 33,
+      "minecraft:dyed_color": 8998952,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "amount": 0.5,
+          "id": "hades:wood_helmet_armor",
+          "operation": "add_value",
+          "slot": "head"
+        }
+      ]
+    }
+  }
+}

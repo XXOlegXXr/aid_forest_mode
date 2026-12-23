@@ -1,0 +1,53 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": "minecraft:stick",
+    "X": "minecraft:amethyst_shard"
+  },
+  "pattern": [
+    "XXX",
+    " # ",
+    " # "
+  ],
+  "result": {
+    "id": "minecraft:golden_pickaxe",
+    "components": {
+      "minecraft:item_name": "Аметистове кайло",
+      "minecraft:enchantable": {
+        "value": 22
+      },
+      "minecraft:max_damage": 32,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "amount": 1,
+          "id": "hades:amethyst_pickaxe_attack_damage",
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "amount": -2.8,
+          "id": "hades:amethyst_pickaxe_attack_speed",
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:tool": {
+        "rules": [
+          {
+            "blocks": "#minecraft:incorrect_for_gold_tool",
+            "correct_for_drops": false
+          },
+          {
+            "blocks": "#minecraft:mineable/pickaxe",
+            "speed": 12,
+            "correct_for_drops": true
+          }
+        ],
+        "damage_per_block": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "placement": {
+    "type": "minecraft:concentric_rings",
+    "count": 6,
+    "distance": 12,
+    "spread": 2,
+    "salt": 0,
+    "preferred_biomes": [
+      "hades:leaf_island"
+    ]
+  },
+  "structures": [
+    {
+      "structure": "hades:outer_islands",
+      "weight": 1
+    }
+  ]
+}

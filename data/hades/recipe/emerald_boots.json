@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": "minecraft:emerald"
+  },
+  "pattern": [
+    "X X",
+    "X X"
+  ],
+  "result": {
+    "id": "minecraft:leather_boots",
+    "components": {
+      "minecraft:item_name": "Смарагдові чоботи",
+      "minecraft:enchantable": {
+        "value": 12
+      },
+      "minecraft:max_damage": 299,
+      "minecraft:dyed_color": 47462,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "amount": 2.5,
+          "id": "hades:emerald_boots_armor",
+          "operation": "add_value",
+          "slot": "feet"
+        }
+      ]
+    }
+  }
+}

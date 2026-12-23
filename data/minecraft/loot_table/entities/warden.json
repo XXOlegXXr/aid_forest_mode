@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:entity",
+  "random_sequence": "minecraft:entities/warden",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:wither_skeleton_skull",
+              "modifier": [
+                {
+                  "type": "minecraft:set_components",
+                  "components": {
+                    "minecraft:custom_name": "Череп Стража Аїда"
+                  }
+                }
+              ],
+              "condition": {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "dimension": "hades:underworld"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:sculk_catalyst"
+            }
+          ]
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

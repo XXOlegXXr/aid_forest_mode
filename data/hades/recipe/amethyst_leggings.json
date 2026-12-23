@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": "minecraft:amethyst_shard"
+  },
+  "pattern": [
+    "XXX",
+    "X X",
+    "X X"
+  ],
+  "result": {
+    "id": "minecraft:leather_leggings",
+    "components": {
+      "minecraft:item_name": "Аметистові штани",
+      "minecraft:enchantable": {
+        "value": 25
+      },
+      "minecraft:max_damage": 105,
+      "minecraft:dyed_color": 10040302,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "amount": 3,
+          "id": "hades:amethyst_leggings_armor",
+          "operation": "add_value",
+          "slot": "legs"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:set_enchantments",
+  "enchantments": {
+    "minecraft:riptide": 0,
+    "minecraft:channeling": 0
+  }
+}

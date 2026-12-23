@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": "minecraft:lapis_lazuli"
+  },
+  "pattern": [
+    "X X",
+    "XXX",
+    "XXX"
+  ],
+  "result": {
+    "id": "minecraft:leather_chestplate",
+    "components": {
+      "minecraft:item_name": "Лазуритовий нагрудник",
+      "minecraft:enchantable": {
+        "value": 25
+      },
+      "minecraft:max_damage": 112,
+      "minecraft:dyed_color": 1391598,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "amount": 5,
+          "id": "hades:lapis_chestplate_armor",
+          "operation": "add_value",
+          "slot": "chest"
+        }
+      ]
+    }
+  }
+}

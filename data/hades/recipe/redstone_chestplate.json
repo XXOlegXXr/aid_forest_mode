@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": "minecraft:redstone"
+  },
+  "pattern": [
+    "X X",
+    "XXX",
+    "XXX"
+  ],
+  "result": {
+    "id": "minecraft:leather_chestplate",
+    "components": {
+      "minecraft:item_name": "Редстоуновий нагрудник",
+      "minecraft:enchantable": {
+        "value": 10
+      },
+      "minecraft:max_damage": 96,
+      "minecraft:dyed_color": 15930647,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "amount": 4,
+          "id": "hades:redstone_chestplate_armor",
+          "operation": "add_value",
+          "slot": "chest"
+        }
+      ]
+    }
+  }
+}

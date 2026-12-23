@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": "minecraft:lapis_lazuli"
+  },
+  "pattern": [
+    "X X",
+    "X X"
+  ],
+  "result": {
+    "id": "minecraft:leather_boots",
+    "components": {
+      "minecraft:item_name": "Лазуритові чоботи",
+      "minecraft:enchantable": {
+        "value": 25
+      },
+      "minecraft:max_damage": 91,
+      "minecraft:dyed_color": 1391598,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "amount": 1,
+          "id": "hades:lapis_boots_armor",
+          "operation": "add_value",
+          "slot": "feet"
+        }
+      ]
+    }
+  }
+}

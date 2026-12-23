@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": "minecraft:stick",
+    "X": "minecraft:lapis_lazuli"
+  },
+  "pattern": [
+    "X",
+    "X",
+    "#"
+  ],
+  "result": {
+    "id": "minecraft:golden_sword",
+    "components": {
+      "minecraft:item_name": "Лазуритовий меч",
+      "minecraft:enchantable": {
+        "value": 22
+      },
+      "minecraft:max_damage": 32,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "amount": 3,
+          "id": "hades:lapis_sword_attack_damage",
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "amount": -2.4,
+          "id": "hades:lapis_sword_attack_speed",
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

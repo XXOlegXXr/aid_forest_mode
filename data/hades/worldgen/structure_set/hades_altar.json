@@ -1,0 +1,20 @@
+{
+  "placement": {
+    "type": "minecraft:concentric_rings",
+    "count": 10,
+    "distance": 24,
+    "spread": 3,
+    "salt": 0,
+    "preferred_biomes": [
+      "hades:styx_banks",
+      "hades:bone_wastes",
+      "hades:sculk_abyss"
+    ]
+  },
+  "structures": [
+    {
+      "structure": "hades:hades_altar",
+      "weight": 1
+    }
+  ]
+}

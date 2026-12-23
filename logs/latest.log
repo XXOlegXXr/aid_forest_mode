@@ -1,0 +1,13 @@
+[20:35:19] [main/INFO]: Found new data pack file/hades_realm.zip, loading it automatically
+[20:35:19] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: [hades:leaf_island, hades:underworld]
+[20:35:19] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: positions=6
+[20:35:20] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: positions=10
+[20:35:20] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: origin Vec3i{x=31, y=22, z=31}
+[20:35:20] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: canopy Vec3i{x=31, y=22, z=31}
+[20:35:20] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: grove Vec3i{x=31, y=22, z=31}
+[20:35:20] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: orchard Vec3i{x=31, y=22, z=31}
+[20:35:20] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: hades_altar Vec3i{x=11, y=8, z=11}
+[20:35:21] [ForkJoinPool.commonPool-worker-13/INFO]: Loaded 1866 advancements
+[20:35:21] [ForkJoinPool.commonPool-worker-3/INFO]: [STDOUT]: [hades:back, hades:setup, hades:home, hades:strike, hades:open/leaf, hades:frame/dark, hades:prepare, hades:hall, hades:tick, hades:frame/leaf, hades:enter/leaf, hades:impact, hades:scan, hades:mode, hades:retry, hades:gate, hades:load, hades:enter/dark, hades:open/dark]
+[20:35:21] [ForkJoinPool.commonPool-worker-3/INFO]: [STDOUT]: Recipes=40
+[20:35:21] [ForkJoinPool.commonPool-worker-3/INFO]: [STDOUT]: Loot=[ResourceKey[minecraft:loot_table / hades:chests/hades_treasure], ResourceKey[minecraft:loot_table / hades:chests/leaf_decor], ResourceKey[minecraft:loot_table / minecraft:entities/warden]]

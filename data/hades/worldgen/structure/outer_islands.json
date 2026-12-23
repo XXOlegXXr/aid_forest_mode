@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:jigsaw",
+  "biomes": [
+    "hades:leaf_island"
+  ],
+  "start_pool": "hades:outer_islands",
+  "start_height": {
+    "absolute": 54
+  },
+  "size": 0,
+  "max_distance_from_center": 48,
+  "use_expansion_hack": false,
+  "step": "surface_structures",
+  "spawn_overrides": {}
+}

@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": "#minecraft:planks"
+  },
+  "pattern": [
+    "X X",
+    "X X"
+  ],
+  "result": {
+    "id": "minecraft:leather_boots",
+    "components": {
+      "minecraft:item_name": "Дерев’яні чоботи",
+      "minecraft:enchantable": {
+        "value": 5
+      },
+      "minecraft:max_damage": 39,
+      "minecraft:dyed_color": 8998952,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "amount": 0.5,
+          "id": "hades:wood_boots_armor",
+          "operation": "add_value",
+          "slot": "feet"
+        }
+      ]
+    }
+  }
+}

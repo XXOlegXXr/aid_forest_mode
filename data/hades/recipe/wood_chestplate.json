@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": "#minecraft:planks"
+  },
+  "pattern": [
+    "X X",
+    "XXX",
+    "XXX"
+  ],
+  "result": {
+    "id": "minecraft:leather_chestplate",
+    "components": {
+      "minecraft:item_name": "Дерев’яний нагрудник",
+      "minecraft:enchantable": {
+        "value": 5
+      },
+      "minecraft:max_damage": 48,
+      "minecraft:dyed_color": 8998952,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "amount": 2,
+          "id": "hades:wood_chestplate_armor",
+          "operation": "add_value",
+          "slot": "chest"
+        }
+      ]
+    }
+  }
+}

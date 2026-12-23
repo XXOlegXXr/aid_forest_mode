@@ -1,0 +1,53 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": "minecraft:stick",
+    "X": "minecraft:emerald"
+  },
+  "pattern": [
+    "XXX",
+    " # ",
+    " # "
+  ],
+  "result": {
+    "id": "minecraft:iron_pickaxe",
+    "components": {
+      "minecraft:item_name": "Смарагдове кайло",
+      "minecraft:enchantable": {
+        "value": 12
+      },
+      "minecraft:max_damage": 750,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "amount": 3.5,
+          "id": "hades:emerald_pickaxe_attack_damage",
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "amount": -2.8,
+          "id": "hades:emerald_pickaxe_attack_speed",
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:tool": {
+        "rules": [
+          {
+            "blocks": "#minecraft:incorrect_for_iron_tool",
+            "correct_for_drops": false
+          },
+          {
+            "blocks": "#minecraft:mineable/pickaxe",
+            "speed": 7,
+            "correct_for_drops": true
+          }
+        ],
+        "damage_per_block": 1
+      }
+    }
+  }
+}

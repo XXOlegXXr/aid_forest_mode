@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:jigsaw",
+  "biomes": [
+    "hades:styx_banks",
+    "hades:bone_wastes",
+    "hades:sculk_abyss"
+  ],
+  "start_pool": "hades:hades_altar",
+  "start_height": {
+    "absolute": 48
+  },
+  "size": 0,
+  "max_distance_from_center": 48,
+  "use_expansion_hack": false,
+  "step": "surface_structures",
+  "spawn_overrides": {}
+}

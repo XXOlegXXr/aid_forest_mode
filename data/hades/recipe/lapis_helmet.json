@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": "minecraft:lapis_lazuli"
+  },
+  "pattern": [
+    "XXX",
+    "X X"
+  ],
+  "result": {
+    "id": "minecraft:leather_helmet",
+    "components": {
+      "minecraft:item_name": "Лазуритовий шолом",
+      "minecraft:enchantable": {
+        "value": 25
+      },
+      "minecraft:max_damage": 77,
+      "minecraft:dyed_color": 1391598,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "amount": 2,
+          "id": "hades:lapis_helmet_armor",
+          "operation": "add_value",
+          "slot": "head"
+        }
+      ]
+    }
+  }
+}

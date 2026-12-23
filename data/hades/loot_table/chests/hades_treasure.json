@@ -1,0 +1,212 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:trident",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_name": "Тризубець Зевса",
+                "minecraft:enchantments": {
+                  "channeling": 1,
+                  "riptide": 3,
+                  "loyalty": 3,
+                  "impaling": 5,
+                  "unbreaking": 10
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_hoe",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_name": "Коса Аїда",
+                "minecraft:enchantments": {
+                  "fortune": 20,
+                  "unbreaking": 10
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:spawner"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:end_portal_frame",
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": 3
+            }
+          ]
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": {
+            "pools": [
+              {
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "name": "minecraft:bedrock",
+                    "modifier": [
+                      {
+                        "type": "minecraft:set_count",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min": 1,
+                          "max": 2
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "rolls": 1
+              },
+              {
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "name": "minecraft:light",
+                    "modifier": [
+                      {
+                        "type": "minecraft:set_count",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min": 8,
+                          "max": 16
+                        }
+                      },
+                      {
+                        "type": "minecraft:set_components",
+                        "components": {
+                          "minecraft:block_state": {
+                            "level": "15"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "rolls": 1
+              },
+              {
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "name": "minecraft:barrier",
+                    "modifier": [
+                      {
+                        "type": "minecraft:set_count",
+                        "count": {
+                          "type": "minecraft:uniform",
+                          "min": 4,
+                          "max": 8
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "rolls": 1
+              }
+            ]
+          }
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:player_head"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:dragon_head"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:reinforced_deepslate",
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 4,
+                "max": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": {
+            "pools": [
+              {
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "name": "minecraft:villager_spawn_egg"
+                  },
+                  {
+                    "type": "minecraft:item",
+                    "name": "minecraft:allay_spawn_egg"
+                  },
+                  {
+                    "type": "minecraft:item",
+                    "name": "minecraft:blaze_spawn_egg"
+                  },
+                  {
+                    "type": "minecraft:item",
+                    "name": "minecraft:iron_golem_spawn_egg"
+                  }
+                ],
+                "rolls": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_name": "Еліксир Тіні",
+                "minecraft:potion_contents": {
+                  "custom_effects": [
+                    {
+                      "id": "minecraft:invisibility",
+                      "duration": 36000,
+                      "show_particles": false
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "rolls": 2
+    }
+  ]
+}
